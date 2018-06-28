@@ -26,9 +26,7 @@ Overall, two pairs of pcSNV are observed (Line 1 and 2; first pair `chr22:213496
 
 Now, according to MACARON:
 
-__1.__ Rather than considering these two SNVs as two different variant events, it should be regarded as combined `chr22:23247169-23247170` variation event as both SNVs affecting the same genetic codon.
-
-__2.__ 
+Rather than considering these two SNVs as two different variation events, it should be regarded as combined `chr22:23247169-23247170` variation event as both SNVs affecting the same genetic codon. So, the re-annotation should be the merging of two ALT_Act tTt
 
  interpreted as `chr22:21349676-21349677` that codes for a genetic codon `TCt` at `position 92 (S92T and S92F)` for gene `LZTR1` but since these two SNVs is located with the same genetic codon `ATt`
 
