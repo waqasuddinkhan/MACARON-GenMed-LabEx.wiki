@@ -24,7 +24,11 @@ chr22	23247170	rs540954398	G	T	IGLJ3	716.0	G/G	G/T	G/G	0/0	0/1	0/0	MISSENSE	W39L
 ```
 Overall, two pairs of pcSNV are observed (Line 1 and 2; first pair `chr22:21349676-21349677`, and Line 3 and 4; second pair `chr22:23247169-23247170`). Since we learned this from available SNVs annotation callers, we start to interpret each SNV (individually) of first pair. `chr22:21349676` part of the genetic codon `Tct` codes for the amino acid position `S92` for the protein product of gene `LZTR1`. For allele `A`, `Tct` changes to `Act` that now codes for `T92`. `chr22:21349677` also part of the genetic codon `tCt` so codes for the same amino acid position `S92` for the protein product of gene `LZTR1`. For allele `T`, `tCt` changes to `tTt` that now codes for `F92`.
 
-As the positions MACARON 
+Now, according to MACARON:
+
+__1.__ Rather than considering these two SNVs as two different variant events, it should be regarded as combined `chr22:23247169-23247170` variation event as both SNVs affecting the same genetic codon.
+
+__2.__ 
 
  interpreted as `chr22:21349676-21349677` that codes for a genetic codon `TCt` at `position 92 (S92T and S92F)` for gene `LZTR1` but since these two SNVs is located with the same genetic codon `ATt`
 
