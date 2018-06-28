@@ -5,7 +5,9 @@ Welcome to the Wiki Page of MACARON
 
 [//]: # (BEGIN automated TOC section, any edits will be overwritten on next source refresh)
 
-* [Updates](#updates)
+# * [Interpretation of MACARON Output](#interpretation-of-macaron-output)
+
+# * [Updates](#updates)
 
 [//]: # (END automated TOC section, any edits will be overwritten on next source refresh)
 
