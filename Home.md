@@ -52,7 +52,7 @@ sub1 chr22:21349676-21349677 sample02
         11 AT
         14 TC
 ```
-The first line `sub1 chr22:21349676-21349677 sample02` indicates the numbering (do not confuse with `sub`, it is just the `sub`stitution of REF codon to ALT Codon in first pair of pcSNV in as observed in [MACARON_output.txt](https://github.com/waqasuddinkhan/MACARON-GenMed-LabEx/wiki/Home/_edit#interpretation-of-macaron-output), chr coordinates
+The first line `sub1 chr22:21349676-21349677 sample02` indicates the numbering (do not confuse with `sub`, it is just the `sub`stitution of REF codon to ALT Codon in first pair of pcSNV in as observed in [MACARON_output.txt](https://github.com/waqasuddinkhan/MACARON-GenMed-LabEx/wiki/Home/_edit#interpretation-of-macaron-output), chr coordinates with sample name. 
 
 # Updates
 
