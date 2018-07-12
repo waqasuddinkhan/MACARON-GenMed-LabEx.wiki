@@ -1,19 +1,23 @@
 Welcome to the Wiki Page of MACARON
 ================
 
-# Table of Contents
+## Table of Contents
 
 [//]: # (BEGIN automated TOC section, any edits will be overwritten on next source refresh)
 
-# * [Interpretation of MACARON Output](#interpretation-of-macaron-output)
+### [Interpretation of MACARON Output](#interpretation-of-macaron-output)
 
-# * [Updates](#updates)
+### [Sample Allelic (or Genotype) Status of SnpCluster](#sample-allelic-(-or-genotype-)-status-of-snpcluster)
+
+### [Interpretation of MACARON_validate.sh Output](#interpretation-of-macaron-_-validate-.-sh-output)
+
+### [Updates](#updates)
 
 [//]: # (END automated TOC section, any edits will be overwritten on next source refresh)
 
 # Interpretation of MACARON Output
 
-Let's try to explore the MACARON_output.txt
+Let's try to explore the MACARON_output.txt:
 
 ```
 CHROM	POS	ID	REF	ALT	Gene_Name	QUAL	sample01.GT	sample02.GT	sample03.GT	sample01.GT	sample02.GT	sample03.GT	Protein_coding_Gene_Name	AA-Change	REF-codon	ALT-codon	ALT-codon_merge-2VAR	AA-Change-2VAR	ALT-codon_merge-3VAR	AA-Change-3VAR
@@ -26,9 +30,29 @@ Overall, two pairs of pcSNV are observed (Line 1 and 2; first pair `chr22:213496
 
 Now, according to MACARON:
 
-Rather than considering these two SNVs as two different variation events, it should be regarded as combined `chr22:23247169-23247170` variation event as both SNVs affecting the same genetic codon. So, the re-annotation should be the merging of two ALT_Act tTt
+Rather than considering these two SNVs as two different variation events, it should be regarded as combined `chr22:23247169-23247170` variation event as both SNVs affecting the same genetic codon. So, the re-annotation should be the merging of two ALT-codon, that is, `Act` and `tTt` to form a new codon `ATt` that codes for `I`. 
 
- interpreted as `chr22:21349676-21349677` that codes for a genetic codon `TCt` at `position 92 (S92T and S92F)` for gene `LZTR1` but since these two SNVs is located with the same genetic codon `ATt`
+# Sample Allelic (or Genotype) Status of SnpCluster
+
+Continuing our focus on first pair of pcSNV, here, we will access how many samples have:
+
+* this pcSNV `(chr22:23247169-23247170)`, and
+* What is the allelic (or genotype) status of this pcSNV?
+
+`sample01` and `sample03` both are homozygous reference to this pcSNV but `sample02` is heterozygous reference. So, the user needs to focus `sample02` for validating pcSNV.
+
+# Interpretation of MACARON_validate.sh Output
+
+Let's try to understand the output of [MACARON_validate.sh](https://github.com/waqasuddinkhan/MACARON-GenMed-LabEx#validating-snvs-existed-on-the-same-reads):
+
+ ```
+sub1 chr22:21349676-21349677 sample02
+        1 AA
+        1 T
+        11 AT
+        14 TC
+```
+The first line `sub1 chr22:21349676-21349677 sample02` indicates the numbering (do not confuse with `sub`, it is just the `sub`stitution of REF codon to ALT Codon in first pair of pcSNV in as observed in [MACARON_output.txt](https://github.com/waqasuddinkhan/MACARON-GenMed-LabEx/wiki/Home/_edit#interpretation-of-macaron-output), chr coordinates
 
 # Updates
 
