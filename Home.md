@@ -7,15 +7,15 @@ Welcome to the Wiki Page of MACARON
 
 ### [Interpretation of MACARON Output](#interpretation-of-macaron-output)
 
-### [2. Sample Allelic (or Genotype) Status of SnpCluster](#sample-allelic-(-or-genotype-)-status-of-snpcluster)
+### [Sample Allelic (or Genotype) Status of SnpCluster](#sample-allelic-(-or-genotype-)-status-of-snpcluster)
 
-### [3. Interpretation of MACARON_validate.sh Output](#interpretation-of-macaron-_-validate-.-sh-output)
+### [Interpretation of MACARON_validate.sh Output](#interpretation-of-macaron-_-validate-.-sh-output)
 
-### [4. Updates](#updates)
+### [Updates](#updates)
 
 [//]: # (END automated TOC section, any edits will be overwritten on next source refresh)
 
-# 1. Interpretation of MACARON Output
+# Interpretation of MACARON Output
 
 Let's try to explore the MACARON_output.txt:
 
@@ -32,7 +32,7 @@ Now, according to MACARON:
 
 Rather than considering these two SNVs as two different variation events, it should be regarded as combined `chr22:23247169-23247170` variation event as both SNVs affecting the same genetic codon. So, the re-annotation should be the merging of two ALT-codon, that is, `Act` and `tTt` to form a new codon `ATt` that codes for `I`. 
 
-# 2. Sample Allelic (or Genotype) Status of SnpCluster
+# Sample Allelic (or Genotype) Status of SnpCluster
 
 Continuing our focus on first pair of pcSNV, here, we will access how many samples have:
 
@@ -41,7 +41,7 @@ Continuing our focus on first pair of pcSNV, here, we will access how many sampl
 
 `sample01` and `sample03` both are homozygous reference to this pcSNV but `sample02` is heterozygous reference. So, the user needs to focus `sample02` for validating pcSNV.
 
-# 3. Interpretation of MACARON_validate.sh Output
+# Interpretation of MACARON_validate.sh Output
 
 Let's try to understand the output of [MACARON_validate.sh](https://github.com/waqasuddinkhan/MACARON-GenMed-LabEx#validating-snvs-existed-on-the-same-reads):
 
@@ -58,7 +58,7 @@ As we understood from [Interpretation of MACARON Output](https://github.com/waqa
 
 [[/home/wuk/Pictures/for_macaron_wiki.png]]
 
-# 4. Updates
+# Updates
 
 version 0.4 [06/13/18] after suggested patches of DYLAN
 -----------------------
