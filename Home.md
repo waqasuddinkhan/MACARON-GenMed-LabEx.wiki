@@ -32,7 +32,7 @@ Now, according to MACARON:
 
 Rather than considering these two SNVs as two different variation events, it should be regarded as combined `chr22:23247169-23247170` variation event as both SNVs affecting the same genetic codon. So, the re-annotation should be the merging of two ALT-codon, that is, `Act` and `tTt` to form a new codon `ATt` that codes for `I`. 
 
-# Sample Allelic (or Genotype) Status of SnpCluster
+# Sample Allelic or Genotype Status of SnpCluster
 
 Continuing our focus on first pair of pcSNV, here, we will access how many samples have:
 
@@ -41,7 +41,7 @@ Continuing our focus on first pair of pcSNV, here, we will access how many sampl
 
 `sample01` and `sample03` both are homozygous reference to this pcSNV but `sample02` is heterozygous reference. So, the user needs to focus `sample02` for validating pcSNV.
 
-# Interpretation of MACARON_validate.sh Output
+# Interpretation of MACARON_validate Output
 
 Let's try to understand the output of [MACARON_validate.sh](https://github.com/waqasuddinkhan/MACARON-GenMed-LabEx#validating-snvs-existed-on-the-same-reads):
 
