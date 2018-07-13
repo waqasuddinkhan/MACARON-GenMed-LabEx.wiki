@@ -7,9 +7,9 @@ Welcome to the Wiki Page of MACARON
 
 ### [Interpretation of MACARON Output](#interpretation-of-macaron-output)
 
-### [Sample Allelic (or Genotype) Status of SnpCluster](#sample-allelic-or-genotype-status-of-snpcluster)
+### [Sample Allelic or Genotype Status of SnpCluster](#sample-allelic-or-genotype-status-of-snpcluster)
 
-### [Interpretation of MACARON_validate.sh Output](#interpretation-of-macaron-validate-sh-output)
+### [Interpretation of MACARON_validate Output](#interpretation-of-macaron-validate-output)
 
 ### [Updates](#updates)
 
