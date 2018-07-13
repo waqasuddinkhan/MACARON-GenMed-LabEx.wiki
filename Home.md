@@ -9,7 +9,7 @@ Welcome to the Wiki Page of MACARON
 
 ### [Sample Allelic or Genotype Status of SnpCluster](#sample-allelic-or-genotype-status-of-snpcluster)
 
-### [Interpretation of MACARON_validate Output](#interpretation-of-macaron-validate-output)
+### [Interpretation of MACARON Validation Output](#interpretation-of-macaron-validation-output)
 
 ### [Updates](#updates)
 
@@ -41,7 +41,7 @@ Continuing our focus on first pair of pcSNV, here, we will access how many sampl
 
 `sample01` and `sample03` both are homozygous reference to this pcSNV but `sample02` is heterozygous reference. So, the user needs to focus `sample02` for validating pcSNV.
 
-# Interpretation of MACARON_validate Output
+# Interpretation of MACARON Validation Output
 
 Let's try to understand the output of [MACARON_validate.sh](https://github.com/waqasuddinkhan/MACARON-GenMed-LabEx#validating-snvs-existed-on-the-same-reads):
 
