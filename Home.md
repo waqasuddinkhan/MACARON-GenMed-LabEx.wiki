@@ -56,6 +56,8 @@ The first line `sub1 chr22:21349676-21349677 sample02` indicates the numbering (
 
 As we understood from [Interpretation of MACARON Output](#https://github.com/waqasuddinkhan/MACARON-GenMed-LabEx/wiki/Home/_edit#interpretation-of-macaron-output), the `ALT` bases we are looking at position `chr22:21349676-21349677` should be `AT`. So, total we have **29 read counts** for this pcSNV. `1 for AA`, `1 for T`, `11 for AT` and `14 for TC`. Since sample02 is heterozygous reference for this pcSNV, out of 29 reads, 11 reads have `AT` pcSNV existed on the same read.
 
+[[/home/wuk/Pictures/for_macaron_wiki.png]]
+
 # 4. Updates
 
 version 0.4 [06/13/18] after suggested patches of DYLAN
