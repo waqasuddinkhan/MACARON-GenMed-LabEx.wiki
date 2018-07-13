@@ -5,7 +5,7 @@ Welcome to the Wiki Page of MACARON
 
 [//]: # (BEGIN automated TOC section, any edits will be overwritten on next source refresh)
 
-### [1. Interpretation of MACARON Output](#interpretation-of-macaron-output)
+### [Interpretation of MACARON Output](#interpretation-of-macaron-output)
 
 ### [2. Sample Allelic (or Genotype) Status of SnpCluster](#sample-allelic-(-or-genotype-)-status-of-snpcluster)
 
